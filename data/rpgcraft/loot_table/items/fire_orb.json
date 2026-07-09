@@ -1,0 +1,23 @@
+{
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:item",
+      "name": "minecraft:magma_cream",
+      "functions": [
+        { "function": "minecraft:set_components",
+          "components": {
+            "minecraft:custom_data": { "rpgcraft": { "id": "fire_orb", "type": "ability" } },
+            "minecraft:custom_name": { "text": "화염 구슬", "color": "red", "italic": false },
+            "minecraft:lore": [
+              { "text": "보조손에 들면 활성화", "color": "dark_gray", "italic": false },
+              { "text": "화염 저항 + 주변에 불꽃 오라", "color": "red", "italic": false },
+              { "text": "[능력]", "color": "yellow", "italic": false }
+            ],
+            "minecraft:enchantment_glint_override": true
+          }
+        }
+      ]
+    }]
+  }]
+}

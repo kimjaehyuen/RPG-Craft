@@ -1,0 +1,24 @@
+{
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:item",
+      "name": "minecraft:golden_sword",
+      "functions": [
+        { "function": "minecraft:set_components",
+          "components": {
+            "minecraft:custom_data": { "rpgcraft": { "id": "blaze_sword", "type": "sword" } },
+            "minecraft:custom_name": { "text": "화염의 검", "color": "gold", "italic": false },
+            "minecraft:lore": [
+              { "text": "주손에 들면 활성화", "color": "dark_gray", "italic": false },
+              { "text": "공격 시 대상에게 화염 부여", "color": "red", "italic": false },
+              { "text": "[검]", "color": "yellow", "italic": false }
+            ],
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:unbreakable": {}
+          }
+        }
+      ]
+    }]
+  }]
+}
