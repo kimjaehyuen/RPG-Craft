@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:magma_cream",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "rpgcraft": {
+                    "id": "fire_orb",
+                    "type": "ability",
+                    "rarity": "legendary",
+                    "lvl": 5
+                  }
+                },
+                "minecraft:custom_name": {
+                  "text": "화염 구슬 +5",
+                  "color": "gold",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "★★★★★ 전설 (LEGENDARY)",
+                    "color": "gold",
+                    "italic": false
+                  },
+                  {
+                    "text": "강화 단계: +5 / +5",
+                    "color": "light_purple",
+                    "italic": false
+                  },
+                  {
+                    "text": "보조손에 들면 활성화",
+                    "color": "dark_gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "화염 저항 + 점화 오라 (강화 시 범위 증가)",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "[능력]",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ],
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:max_stack_size": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

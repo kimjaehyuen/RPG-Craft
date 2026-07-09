@@ -3,6 +3,7 @@
 scoreboard objectives add rpg.temp dummy
 scoreboard objectives add rpg.time dummy
 scoreboard objectives add rpg.config dummy
+scoreboard objectives add rpg.lvl dummy
 
 # ── 설정값 (fakeplayer 점수로 관리) ────────────────
 # 드롭 확률: 1000분율 (80 = 8%)

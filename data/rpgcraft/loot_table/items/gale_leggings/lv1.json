@@ -1,0 +1,63 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_leggings",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "rpgcraft": {
+                    "id": "gale_leggings",
+                    "type": "armor",
+                    "rarity": "common",
+                    "lvl": 1
+                  }
+                },
+                "minecraft:custom_name": {
+                  "text": "질풍의 각반 +1",
+                  "color": "white",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "★ 일반 (COMMON)",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "강화 단계: +1 / +5",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "각반 슬롯에 착용 시 활성화",
+                    "color": "dark_gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "신속 효과 부여 (강화 시 강력해짐)",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "[방어구 - 각반]",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ],
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:max_stack_size": 1,
+                "minecraft:unbreakable": {}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
