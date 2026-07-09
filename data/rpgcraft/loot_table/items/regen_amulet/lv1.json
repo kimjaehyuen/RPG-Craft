@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:amethyst_shard",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "rpgcraft": {
+                    "id": "regen_amulet",
+                    "type": "accessory",
+                    "rarity": "epic",
+                    "lvl": 1
+                  }
+                },
+                "minecraft:custom_name": {
+                  "text": "재생의 부적 +1",
+                  "color": "light_purple",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "★★★★ 영웅 (EPIC)",
+                    "color": "light_purple",
+                    "italic": false
+                  },
+                  {
+                    "text": "강화 단계: +1 / +5",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "인벤토리 좌상단 3칸에 두면 활성화",
+                    "color": "dark_gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "체력 재생 (+3: 재생 II)",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "[장신구]",
+                    "color": "yellow",
+                    "italic": false
+                  }
+                ],
+                "minecraft:enchantment_glint_override": true,
+                "minecraft:max_stack_size": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

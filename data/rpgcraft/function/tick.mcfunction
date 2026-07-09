@@ -5,3 +5,6 @@ execute if score #global rpg.time matches 40.. run scoreboard players set #globa
 
 # ── 모든 생존/모험 모드 플레이어의 슬롯 검사 ────────
 execute as @a[gamemode=!spectator] at @s run function rpgcraft:slot/check_all
+
+# ── 강화 시스템: 조합창(2x2) 위 2칸 검사 ────────────
+execute as @a[gamemode=!spectator] at @s run function rpgcraft:upgrade/detect
